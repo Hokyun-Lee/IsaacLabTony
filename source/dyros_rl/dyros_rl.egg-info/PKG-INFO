@@ -1,0 +1,36 @@
+Metadata-Version: 2.4
+Name: dyros_rl
+Version: 1.0.0
+Summary: Extension containing reinforcement learning related utilities.
+Home-page: https://github.com/yongarry/isaaclab_dyros
+Author: Jaeyong Shin
+Author-email: jasonshin0537@snu.ac.kr
+Maintainer: Jaeyong Shin
+Keywords: robotics,rl,wrappers,learning
+Classifier: Natural Language :: English
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Isaac Sim :: 4.5.0
+Classifier: Isaac Sim :: 5.0.0
+Classifier: Isaac Sim :: 5.1.0
+Requires-Python: >=3.10
+Requires-Dist: numpy<2
+Requires-Dist: torch>=2.7
+Requires-Dist: torchvision>=0.14.1
+Requires-Dist: protobuf!=5.26.0,>=4.25.8
+Requires-Dist: hydra-core
+Requires-Dist: h5py
+Requires-Dist: tensorboard
+Requires-Dist: moviepy
+Requires-Dist: pillow==11.3.0
+Requires-Dist: packaging<24
+Requires-Dist: rsl-rl-lib==3.2.0
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: home-page
+Dynamic: keywords
+Dynamic: maintainer
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary

@@ -1,0 +1,26 @@
+Metadata-Version: 2.4
+Name: dyros
+Version: 1.0.0
+Summary: Extension providing custom framework interfaces and abstractions for IsaacLab.
+Home-page: https://github.com/yongarry/isaaclab_dyros
+Author: Jaeyong Shin
+Author-email: jasonshin0537@snu.ac.kr
+Maintainer: Jaeyong Shin
+Keywords: robotics,learning,ai
+Classifier: Natural Language :: English
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Isaac Sim :: 4.5.0
+Classifier: Isaac Sim :: 5.0.0
+Classifier: Isaac Sim :: 5.1.0
+Requires-Python: >=3.10
+Requires-Dist: isaaclab
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: home-page
+Dynamic: keywords
+Dynamic: maintainer
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary

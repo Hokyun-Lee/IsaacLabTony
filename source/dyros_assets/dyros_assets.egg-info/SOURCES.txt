@@ -1,0 +1,8 @@
+pyproject.toml
+setup.py
+dyros_assets/__init__.py
+dyros_assets.egg-info/PKG-INFO
+dyros_assets.egg-info/SOURCES.txt
+dyros_assets.egg-info/dependency_links.txt
+dyros_assets.egg-info/not-zip-safe
+dyros_assets.egg-info/top_level.txt
